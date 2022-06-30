@@ -5,3 +5,5 @@
 [Store Pokemon NFT metadata on IPFS using NFT Storage](https://www.youtube.com/watch?v=LYj1d3UekpI)
 
 [**Sniper proof NFT metadata** (advanced)](https://www.youtube.com/watch?v=fO5nT-TCIZs)
+
+[Web3 Storage and NFT Storage - Alan Shaw](https://www.youtube.com/watch?v=TikfuzIJtxs)
